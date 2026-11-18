@@ -3,10 +3,10 @@
 
 pkgs.stdenv.mkDerivation rec {
   name = "npm";
-  version = "11.21.2";
+  version = "11.21.3";
   src = pkgs.fetchurl {
-    url = "https://registry.npmjs.org/npm/-/npm-11.21.2.tgz";
-    sha512 = "7HPApk+AflMUavSseL1Pm6CnYqMIHk53x+KmuhqmTDqPkjPMgxIpTPcTqsE91EKNw4gFBJV9fnXiSdGm1DXq9A==";
+    url = "https://registry.npmjs.org/npm/-/npm-11.21.3.tgz";
+    sha512 = "5Cf+jE+XctbhH/zjOOqXC+ity7eec/Tkk4Ql38tf6w+1htp2wYPHmE4c1R1Es3DY227Ac14+SLrlYJwkBicbTg==";
   };
   doCheck = true;
   phases = [ "unpackPhase" "installPhase" ];
